@@ -1,0 +1,10 @@
+{
+    "random_baseline": {
+        "episodes_run": 5000,
+        "Avg_survival_reward": "4.42 +- 3.21",
+        "Best episode": 19,
+        "Worst episode": 1,
+        "Crashed into wall": "4445 (88.9%)",
+        "Crashed into obstacle": " 555 (11.1%)"
+    }
+}
